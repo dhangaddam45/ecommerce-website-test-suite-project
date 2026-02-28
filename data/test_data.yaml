@@ -1,0 +1,34 @@
+test_data:
+  users:
+    - username: "testuser@example.com"
+      password: "TestPassword123!"
+      first_name: "John"
+      last_name: "Doe"
+    
+    - username: "admin@example.com"
+      password: "AdminPassword123!"
+      first_name: "Admin"
+      last_name: "User"
+  
+  products:
+    - name: "Laptop"
+      price: 999.99
+      category: "Electronics"
+    
+    - name: "Smartphone"
+      price: 599.99
+      category: "Electronics"
+    
+    - name: "Headphones"
+      price: 199.99
+      category: "Audio"
+  
+  promo_codes:
+    - code: "SAVE10"
+      discount: "10%"
+    
+    - code: "SAVE20"
+      discount: "20%"
+    
+    - code: "FREESHIP"
+      discount: "Free Shipping"
